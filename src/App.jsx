@@ -520,4 +520,13 @@ export default function App() {
                   orders.map((ord) => (
                     <div
                       key={ord.orderCode}
-                      className="rounded-xl border border-stone-800 bg-stone-900 p
+                      className="rounded-xl border border-stone-800 bg-stone-900 p-4"
+          >
+            <p className="font-medium">{ord.orderCode}</p>
+          </div>
+        ))}
+      </div>
+      )}
+    </div>
+  );
+}
